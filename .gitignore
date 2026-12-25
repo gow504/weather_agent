@@ -1,0 +1,21 @@
+
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/

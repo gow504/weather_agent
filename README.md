@@ -96,4 +96,3 @@ Change `GEMINI_MODEL` in `.env`. For another provider, install its SDK and repla
 - DuckDuckGo access is unofficial and can be rate limited.
 
 
-USERINTERFACE

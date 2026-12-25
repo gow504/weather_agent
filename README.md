@@ -94,3 +94,6 @@ Change `GEMINI_MODEL` in `.env`. For another provider, install its SDK and repla
 - Open-Meteo's free endpoint is for non-commercial use; check its terms before shipping.
 - If several cities share a name, the first match is used. Check the country in the answer.
 - DuckDuckGo access is unofficial and can be rate limited.
+
+
+USERINTERFACE
